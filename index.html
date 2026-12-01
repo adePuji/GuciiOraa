@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GUCIORA — Wisata Guci Tegal</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+
+        <div class="navbar-container">
+
+            <!-- LOGO -->
+            <a href="#" class="logo" data-page="beranda">
+                <span class="logo-guci">GUCI</span>
+                <span class="logo-ora">ORA</span>
+            </a>
+
+            <!-- MENU -->
+            <nav class="nav-menu">
+
+                <a href="#" data-page="beranda" class="active">Beranda</a>
+                <a href="#" data-page="destinasi">Destinasi</a>
+                <a href="#" data-page="tentang">Tentang</a>
+                <a href="#" data-page="kontak">Kontak</a>
+                <a href="#" data-page="mapping">Mapping</a>
+
+            </nav>
+
+            <!-- BUTTON -->
+            <a href="#" class="nav-button" data-page="tentang">
+                Jelajahi Guci
+                <span>→</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+    <main>
+
+        <!-- ===== HALAMAN: BERANDA (isi lama, tidak diubah) ===== -->
+        <div class="page active" id="page-beranda">
+
+        <section class="hero" id="bagian-hero">
+
+            <!-- VIDEO BACKGROUND -->
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/videos/hero-guci.mp4" type="video/mp4">
+            </video>
+
+            <!-- OVERLAY -->
+            <div class="hero-overlay"></div>
+
+            <!-- HERO CONTENT -->
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    DESTINASI WISATA • GUCI TEGAL
+                </p>
+
+                <h1>
+                    Wisata Guci
+                    <span>Tegal</span>
+                </h1>
+
+                <p class="hero-description">
+                    Menyusuri kesejukan pegunungan, air yang mengalir,
+                    dan suasana alam Guci yang sulit dilupakan.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#" class="primary-button" data-page="destinasi">
+                        Jelajahi Destinasi
+                        <span>→</span>
+                    </a>
+
+                    <a href="#" class="secondary-button" data-page="tentang">
+                        Tentang Guci
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- SCROLL INDICATOR -->
+            <div class="scroll-indicator">
+
+                <span>SCROLL TO EXPLORE</span>
+
+                <div class="scroll-line"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTRO ================= -->
+        <section class="intro" id="bagian-intro">
+
+            <div class="intro-container">
+
+                <div class="intro-image">
+
+                    <img src="assets/images/guci-about.png" alt="Pemandangan Guci Tegal">
+
+                </div>
+
+
+                <div class="intro-content">
+
+                    <p class="section-label">
+                        TENTANG GUCI
+                    </p>
+
+                    <h2>
+                        Di mana alam
+                        <span>bercerita.</span>
+                    </h2>
+
+                    <p>
+                        Guci merupakan kawasan wisata alam di Kabupaten
+                        Tegal yang berada di kaki Gunung Slamet.
+                        Udara sejuk, pepohonan hijau, dan aliran air
+                        pegunungan menjadi bagian dari pesonanya.
+                    </p>
+
+                    <a href="#" class="text-link" data-page="tentang">
+                        Kenali Guci lebih jauh
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DESTINASI ================= -->
+        <section class="destinations" id="bagian-destinasi">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">
+                        EXPLORE GUCI
+                    </p>
+
+                    <h2>
+                        Destinasi pilihan
+                    </h2>
+
+                </div>
+
+                <p class="section-description">
+                    Beberapa tempat yang bisa kamu jelajahi
+                    ketika berada di Guci.
+                </p>
+
+            </div>
+
+
+            <div class="destination-grid">
+
+                <!-- CARD 1 -->
+                <article class="destination-card" data-page="destinasi" data-target="dest-curug-permadi">
+
+                    <div class="destination-image">
+
+                        <img src="assets/images/curug-permadi.png" alt="Curug Permadi">
+
+                    </div>
+
+                    <div class="destination-content">
+
+                        <p class="destination-location">
+                            GUCI • TEGAL
+                        </p>
+
+                        <h3>
+                            Curug Permadi
+                        </h3>
+
+                        <p>
+                            Nikmati suasana air terjun
+                            di tengah hijaunya alam Guci.
+                        </p>
+
+                        <a href="#" class="text-link" data-page="destinasi" data-target="dest-curug-permadi">
+                            Lihat destinasi
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 2 -->
+                <article class="destination-card" data-page="destinasi" data-target="dest-bukit-bintang">
+
+                    <div class="destination-image">
+
+                        <img src="assets/images/bukit-bintang.png" alt="Bukit Bintang">
+
+                    </div>
+
+                    <div class="destination-content">
+
+                        <p class="destination-location">
+                            GUCI • TEGAL
+                        </p>
+
+                        <h3>
+                            Bukit Bintang
+                        </h3>
+
+                        <p>
+                            Tempat menikmati pemandangan
+                            alam dari ketinggian.
+                        </p>
+
+                        <a href="#" class="text-link" data-page="destinasi" data-target="dest-bukit-bintang">
+                            Lihat destinasi
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CARD 3 -->
+                <article class="destination-card" data-page="destinasi" data-target="dest-baron-hill">
+
+                    <div class="destination-image">
+
+                        <img src="assets/images/baron-hill.png" alt="The Baron Hill of Guci">
+
+                    </div>
+
+                    <div class="destination-content">
+
+                        <p class="destination-location">
+                            GUCI • TEGAL
+                        </p>
+
+                        <h3>
+                            The Baron Hill
+                        </h3>
+
+                        <p>
+                            Menikmati panorama Guci
+                            dengan suasana yang lebih tenang.
+                        </p>
+
+                        <a href="#" class="text-link" data-page="destinasi" data-target="dest-baron-hill">
+                            Lihat destinasi
+                            <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        </div>
+        <!-- ===== AKHIR HALAMAN BERANDA ===== -->
+
+
+        <!-- ===== HALAMAN: DESTINASI ===== -->
+        <div class="page" id="page-destinasi">
+
+            <!-- Pembuka dengan VIDEO latar (sama seperti hero beranda) -->
+            <section class="dest-hero">
+                <video class="hero-video" autoplay muted loop playsinline>
+                    <source src="assets/videos/destinasi.mp4" type="video/mp4">
+                </video>
+                <div class="hero-overlay"></div>
+                <div class="dest-hero-content">
+                    <p class="section-label">KATALOG EKSPLORASI KAWASAN SLAMET</p>
+                    <h2>Temukan Destinasi <span>Pilihanmu</span></h2>
+                    <p class="dest-hero-text">Jelajahi pesona alam di kawasan Guci, Tegal. Dari gemuruh air dingin hingga gardu pandang berketinggian awan.</p>
+                </div>
+            </section>
+
+            <!-- 3 destinasi utama -->
+            <section class="feature-list">
+
+                <article class="feature reveal" id="dest-curug-permadi">
+                    <div class="feature-main">
+                        <div class="feature-media"><img src="assets/images/curug-permadi.png" alt="Curug Permadi"></div>
+                        <div class="feature-body">
+                            <p class="feature-eyebrow">Hulu lembah Guci</p>
+                            <h3>Curug Permadi</h3>
+                            <p class="feature-tags"><span>Air terjun alami</span><span>Ketenangan</span><span>Suasana rimbun</span></p>
+                            <p class="feature-desc">Air terjun dengan aliran air jernih yang dikelilingi pepohonan rimbun di kaki Gunung Slamet. Pas untuk melepas penat dari keramaian kota.</p>
+                            <div class="feature-stats"><div><p class="stat-label">Tiket</p><p class="stat-value">Rp10&ndash;15 rb</p></div><div><p class="stat-label">Jam buka</p><p class="stat-value">07.00&ndash;21.00</p></div><div><p class="stat-label">Suasana</p><p class="stat-value">Sejuk</p></div></div>
+                            <button type="button" class="btn-detail" aria-expanded="false" aria-controls="detail-curug-permadi">
+                                <span class="btn-detail-text">Lihat Detail</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- panel detail: turun saat tombol diklik (class "open") -->
+                    <div class="detail-panel" id="detail-curug-permadi"><div class="detail-inner"><div class="detail-box">
+                        <div class="detail-col">
+                            <h4>Sekilas</h4><p>Curug Permadi dikenal dengan airnya yang jernih dan suasananya yang asri. Di dekatnya ada jalur Permadi, salah satu jalur pendakian ke puncak Gunung Slamet, lengkap dengan area berkemah.</p>
+                            <p class="detail-tip"><strong>Tips:</strong> pakai alas kaki yang tidak licin karena batu mudah basah.</p>
+                        </div>
+                        <div class="detail-col">
+                            <h4>Info praktis</h4>
+                            <dl class="detail-info">
+                                <div><dt>Lokasi</dt><dd>Kawasan wisata Guci, Kec. Bumijawa, Kab. Tegal</dd></div>
+                                <div><dt>Jam buka</dt><dd>Setiap hari, sekitar 07.00&ndash;21.00 WIB</dd></div>
+                                <div><dt>Tiket</dt><dd>Kisaran Rp10.000&ndash;Rp15.000</dd></div>
+                            </dl>
+                            <h4>Yang bisa dilakukan</h4><ul class="detail-points"><li>Menikmati air terjun dan udara sejuk</li><li>Berfoto di antara batu dan pepohonan</li><li>Berkemah dekat jalur Permadi</li></ul>
+                        </div>
+                    </div></div></div>
+                </article>
+
+                <article class="feature reveal" id="dest-bukit-bintang">
+                    <div class="feature-main">
+                        <div class="feature-media"><img src="assets/images/bukit-bintang.png" alt="Bukit Bintang Guci"></div>
+                        <div class="feature-body">
+                            <p class="feature-eyebrow">Punggung hutan pinus</p>
+                            <h3>Bukit Bintang Guci</h3>
+                            <p class="feature-tags"><span>Panorama lembah</span><span>Viewing deck kayu</span><span>Spot foto</span></p>
+                            <p class="feature-desc">Titik pandang di ketinggian dengan hamparan pegunungan yang luas. Udaranya sejuk, apalagi saat pagi dan menjelang malam.</p>
+                            <div class="feature-stats"><div><p class="stat-label">Tiket</p><p class="stat-value">Rp20&ndash;25 rb</p></div><div><p class="stat-label">Jam buka</p><p class="stat-value">24 Jam</p></div><div><p class="stat-label">Menginap</p><p class="stat-value">Glamping</p></div></div>
+                            <button type="button" class="btn-detail" aria-expanded="false" aria-controls="detail-bukit-bintang">
+                                <span class="btn-detail-text">Lihat Detail</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- panel detail: turun saat tombol diklik (class "open") -->
+                    <div class="detail-panel" id="detail-bukit-bintang"><div class="detail-inner"><div class="detail-box">
+                        <div class="detail-col">
+                            <h4>Sekilas</h4><p>Di puncak Bukit Bintang ada beberapa spot foto, salah satunya bertulisan &ldquo;Bukit Bintang Guci&rdquo;. Tersedia juga glamping, camp ground, dan campervan ground bagi yang ingin menginap.</p>
+                            <p class="detail-tip"><strong>Tips:</strong> malam hari di Guci dingin, jadi bawa jaket tebal dan cek cuaca dulu.</p>
+                        </div>
+                        <div class="detail-col">
+                            <h4>Info praktis</h4>
+                            <dl class="detail-info">
+                                <div><dt>Lokasi</dt><dd>Kawasan wisata Guci, Kec. Bumijawa, Kab. Tegal</dd></div>
+                                <div><dt>Jam buka</dt><dd>Dibuka 24 jam</dd></div>
+                                <div><dt>Tiket</dt><dd>Sekitar Rp20.000&ndash;Rp25.000 (belum termasuk parkir)</dd></div>
+                            </dl>
+                            <h4>Yang bisa dilakukan</h4><ul class="detail-points"><li>Menikmati panorama pegunungan</li><li>Berfoto di spot puncak</li><li>Menginap di glamping atau berkemah</li></ul>
+                        </div>
+                    </div></div></div>
+                </article>
+
+                <article class="feature reveal" id="dest-baron-hill">
+                    <div class="feature-main">
+                        <div class="feature-media"><img src="assets/images/baron-hill.png" alt="The Baron Hill of Guci"></div>
+                        <div class="feature-body">
+                            <p class="feature-eyebrow">Lereng perkebunan teh</p>
+                            <h3>The Baron Hill of Guci</h3>
+                            <p class="feature-tags"><span>Jembatan kaca</span><span>Wahana selfie</span><span>Lembah hijau</span></p>
+                            <p class="feature-desc">Jembatan kaca merah yang membentang di atas lembah dengan latar pegunungan hijau, ditambah banyak spot foto bertema.</p>
+                            <div class="feature-stats"><div><p class="stat-label">Tiket</p><p class="stat-value">Mulai Rp15 rb</p></div><div><p class="stat-label">Jam buka</p><p class="stat-value">07.00&ndash;20.00</p></div><div><p class="stat-label">Wahana</p><p class="stat-value">Jembatan kaca</p></div></div>
+                            <button type="button" class="btn-detail" aria-expanded="false" aria-controls="detail-baron-hill">
+                                <span class="btn-detail-text">Lihat Detail</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- panel detail: turun saat tombol diklik (class "open") -->
+                    <div class="detail-panel" id="detail-baron-hill"><div class="detail-inner"><div class="detail-box">
+                        <div class="detail-col">
+                            <h4>Sekilas</h4><p>Selain jembatan kaca, ada spot foto bertema seperti tangan raksasa, balon udara, dan ayunan di tepi jurang. Pengunjung jembatan kaca dibatasi per sesi demi keamanan.</p>
+                            <p class="detail-tip"><strong>Tips:</strong> datang sore untuk suasana senja dan ikuti arahan petugas di jembatan kaca.</p>
+                        </div>
+                        <div class="detail-col">
+                            <h4>Info praktis</h4>
+                            <dl class="detail-info">
+                                <div><dt>Lokasi</dt><dd>Jl. Raya Karangsari &ndash; Guci, Kalengan, Kec. Bumijawa, Kab. Tegal</dd></div>
+                                <div><dt>Jam buka</dt><dd>Setiap hari, sekitar 07.00&ndash;20.00 WIB (akhir pekan bisa sampai 21.00)</dd></div>
+                                <div><dt>Tiket</dt><dd>Mulai sekitar Rp15.000; jembatan kaca bisa ada tiket tambahan</dd></div>
+                            </dl>
+                            <h4>Yang bisa dilakukan</h4><ul class="detail-points"><li>Menyeberangi jembatan kaca</li><li>Berburu foto di spot bertema</li><li>Menikmati senja dari lereng Slamet</li></ul>
+                        </div>
+                    </div></div></div>
+                </article>
+
+            </section>
+
+            <!-- Ajakan bawah -->
+            <section class="dest-cta">
+                <div class="dest-cta-container">
+                    <div>
+                        <p class="section-label">RENCANAKAN EKSPLORASIMU</p>
+                        <h2>Belum menemukan destinasi favoritmu?</h2>
+                        <p class="dest-cta-text">Kami siap membantu merancang rute liburan terbaik untukmu di kawasan Guci.</p>
+                    </div>
+                    <div class="dest-cta-buttons">
+                        <a href="#" class="cta-primary" data-page="beranda">Kembali ke Beranda</a>
+                        <a href="#" class="cta-secondary" data-page="kontak">Hubungi Kami</a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ===== HALAMAN: TENTANG ===== -->
+        <div class="page" id="page-tentang">
+            <section class="tentang">
+                <div class="tentang-container">
+                    <div class="reveal">
+                        <p class="section-label">TENTANG GUCI</p>
+                        <h2>Di kaki <span>Gunung Slamet.</span></h2>
+                        <p class="tentang-text">Guci adalah kawasan wisata alam di Kabupaten Tegal, Jawa Tengah. Udara sejuk, hutan pinus, aliran air pegunungan, dan pemandian air panas membuatnya jadi tempat favorit untuk berlibur.</p>
+                        <p class="tentang-text">GUCIORA hadir sebagai panduan singkat untuk mengenal tiga destinasi pilihan di kawasan ini sebelum kamu berkunjung.</p>
+                    </div>
+                    <!-- 2 foto di halaman Tentang -->
+                    <div class="tentang-foto reveal">
+                        <div class="foto-slot"><img src="assets/images/tentang-1.jpg" alt="Guci Forest"><span class="foto-cap">Guci Forest</span></div>
+                        <div class="foto-slot"><img src="assets/images/tentang-2.jpg" alt="Curug Sriwiti, Guci"><span class="foto-cap">Curug Sriwiti</span></div>
+                    </div>
+                </div>
+
+                <!-- Angka yang menghitung naik saat terlihat -->
+                <div class="angka-row reveal">
+                    <div><p class="angka-nilai"><span class="angka" data-target="3">0</span></p><p class="angka-label">Destinasi unggulan</p></div>
+                    <div><p class="angka-nilai"><span class="angka" data-target="24">0</span> jam</p><p class="angka-label">Bukit Bintang dibuka</p></div>
+                    <div><p class="angka-nilai">Rp<span class="angka" data-target="10">0</span> rb</p><p class="angka-label">Tiket mulai dari</p></div>
+                </div>
+
+                <div class="fakta-grid" id="tentang-fakta"><div class="fakta-card reveal"><h4>Udara sejuk pegunungan</h4><p>Kawasan Guci berada di kaki Gunung Slamet, jadi udaranya sejuk dan cocok untuk melepas penat.</p></div><div class="fakta-card reveal"><h4>Air panas alami</h4><p>Selain curug yang dingin, Guci terkenal dengan pemandian air panas alaminya.</p></div><div class="fakta-card reveal"><h4>Pemandangan &amp; spot foto</h4><p>Dari bukit, lembah, sampai jembatan kaca, banyak sudut yang enak untuk diabadikan.</p></div></div>
+
+                <div class="faq reveal" id="tentang-faq">
+                    <h3>Pertanyaan umum</h3>
+                    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-0">Kapan waktu terbaik berkunjung?<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+                            <div class="detail-panel" id="faq-0"><div class="detail-inner"><p class="faq-a">Pagi hari biasanya lebih sejuk dan tidak terlalu ramai. Cek cuaca dulu karena kawasan pegunungan bisa berkabut atau hujan.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-1">Apakah udaranya dingin?<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+                            <div class="detail-panel" id="faq-1"><div class="detail-inner"><p class="faq-a">Ya, terutama malam hari. Sebaiknya membawa jaket tebal.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-2">Berapa harga tiketnya?<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+                            <div class="detail-panel" id="faq-2"><div class="detail-inner"><p class="faq-a">Berbeda tiap destinasi. Lihat kisarannya di halaman Destinasi, lalu cek info terbaru dari pengelola.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-3">Apakah bisa menginap?<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+                            <div class="detail-panel" id="faq-3"><div class="detail-inner"><p class="faq-a">Bisa. Di Bukit Bintang tersedia glamping, camp ground, dan campervan ground.</p></div></div></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ===== HALAMAN: KONTAK ===== -->
+        <div class="page" id="page-kontak">
+
+            <section class="kontak">
+
+                <div class="kontak-container">
+
+                    <!-- KOLOM KIRI: informasi kontak -->
+                    <div class="kontak-info" id="kontak-info">
+
+                        <p class="section-label">LAYANAN INFORMASI WISATA</p>
+
+                        <h2>
+                            Ada
+                            <span>pertanyaan?</span>
+                        </h2>
+
+                        <p class="kontak-intro">
+                            Hubungi kami atau kirim pesan lewat formulir.
+                            Tim GUCIORA siap membantu menyusun rencana
+                            kunjunganmu ke Guci.
+                        </p>
+
+                        <ul class="kontak-list">
+
+                            <li>
+                                <span class="kontak-icon">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                                    </svg>
+                                </span>
+                                <div>
+                                    <p class="kontak-label">WhatsApp</p>
+                                    <a href="https://wa.me/6281234567890">+62 812-3456-7890</a>
+                                </div>
+                            </li>
+
+                            <li>
+                                <span class="kontak-icon">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                                        <path d="M3 7l9 6 9-6" />
+                                    </svg>
+                                </span>
+                                <div>
+                                    <p class="kontak-label">Email</p>
+                                    <a href="mailto:gucioradumy@gmail.com">gucioradumy@gmail.com</a>
+                                </div>
+                            </li>
+
+                            <li>
+                                <span class="kontak-icon">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" />
+                                        <circle cx="12" cy="10" r="2.5" />
+                                    </svg>
+                                </span>
+                                <div>
+                                    <p class="kontak-label">Pusat Informasi</p>
+                                    <p class="kontak-alamat">
+                                        Jl. Objek Wisata Guci, Tuwel, Bojong,
+                                        Tegal, Jawa Tengah
+                                    </p>
+                                </div>
+                            </li>
+
+                        </ul>
+
+                        <p class="kontak-jam">
+                            <span class="kontak-dot"></span>
+                            Layanan buka setiap hari pukul 07.00 &ndash; 20.00 WIB
+                        </p>
+
+                    </div>
+
+
+                    <!-- KOLOM KANAN: formulir -->
+                    <div class="kontak-card" id="kontak-form">
+
+                        <form id="form-kontak">
+
+                            <!-- Baris 1: nama + email -->
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="nama">Nama lengkap</label>
+                                    <input type="text" id="nama" name="nama"
+                                        placeholder="Contoh: Budi Santoso"
+                                        minlength="3" maxlength="50" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Alamat email</label>
+                                    <input type="email" id="email" name="email"
+                                        placeholder="nama@domain.com" required>
+                                </div>
+
+                            </div>
+
+                            <!-- Baris 2: nomor HP + asal kota -->
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="telepon">Nomor HP / WhatsApp</label>
+                                    <input type="tel" id="telepon" name="telepon"
+                                        placeholder="08123456789"
+                                        pattern="[0-9]{10,13}"
+                                        title="Isi angka saja, 10 sampai 13 digit"
+                                        required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="kota">Asal kota</label>
+                                    <input type="text" id="kota" name="kota"
+                                        placeholder="Contoh: Tangerang Selatan">
+                                </div>
+
+                            </div>
+
+                            <!-- Baris 3: tanggal + jumlah orang -->
+                            <div class="form-row">
+
+                                <div class="form-group">
+                                    <label for="tanggal">Rencana tanggal kunjungan</label>
+                                    <input type="date" id="tanggal" name="tanggal" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="jumlah">Jumlah pengunjung</label>
+                                    <input type="number" id="jumlah" name="jumlah"
+                                        min="1" max="100" value="1" required>
+                                </div>
+
+                            </div>
+
+                            <!-- Radio: pilih satu -->
+                            <fieldset class="form-group">
+                                <legend>Kunjungan sebagai</legend>
+                                <div class="form-choices">
+                                    <label class="choice">
+                                        <input type="radio" name="jenis" value="Pribadi" checked>
+                                        Pribadi
+                                    </label>
+                                    <label class="choice">
+                                        <input type="radio" name="jenis" value="Keluarga">
+                                        Keluarga
+                                    </label>
+                                    <label class="choice">
+                                        <input type="radio" name="jenis" value="Rombongan">
+                                        Rombongan
+                                    </label>
+                                </div>
+                            </fieldset>
+
+                            <!-- Checkbox: boleh pilih lebih dari satu -->
+                            <fieldset class="form-group">
+                                <legend>Destinasi yang diminati</legend>
+                                <div class="form-choices">
+                                    <label class="choice">
+                                        <input type="checkbox" name="destinasi" value="Curug Permadi">
+                                        Curug Permadi
+                                    </label>
+                                    <label class="choice">
+                                        <input type="checkbox" name="destinasi" value="Bukit Bintang">
+                                        Bukit Bintang
+                                    </label>
+                                    <label class="choice">
+                                        <input type="checkbox" name="destinasi" value="The Baron Hill">
+                                        The Baron Hill
+                                    </label>
+                                </div>
+                                <p class="form-error" id="error-destinasi" hidden>
+                                    Pilih minimal satu destinasi.
+                                </p>
+                            </fieldset>
+
+                            <!-- Select: dropdown -->
+                            <div class="form-group">
+                                <label for="topik">Topik pertanyaan</label>
+                                <select id="topik" name="topik" required>
+                                    <option value="">-- Pilih topik --</option>
+                                    <option value="Tiket masuk &amp; jam buka">Tiket masuk &amp; jam buka</option>
+                                    <option value="Penginapan &amp; pemandian air panas">Penginapan &amp; pemandian air panas</option>
+                                    <option value="Rute &amp; kondisi jalan">Rute &amp; kondisi jalan</option>
+                                    <option value="Kunjungan rombongan / acara">Kunjungan rombongan / acara</option>
+                                    <option value="Lainnya">Lainnya</option>
+                                </select>
+                            </div>
+
+                            <!-- Textarea -->
+                            <div class="form-group">
+                                <label for="pesan">Pesan</label>
+                                <textarea id="pesan" name="pesan" rows="4" maxlength="500"
+                                    placeholder="Tuliskan pertanyaan atau rencana perjalananmu ke Guci..."
+                                    required></textarea>
+                            </div>
+
+                            <!-- Checkbox persetujuan -->
+                            <label class="choice choice-setuju">
+                                <input type="checkbox" id="setuju" name="setuju" required>
+                                Data yang saya isi sudah benar.
+                            </label>
+
+                            <!-- Tombol -->
+                            <div class="form-buttons">
+                                <button type="submit" class="form-submit">Kirim Pesan</button>
+                                <button type="reset" class="form-reset">Reset</button>
+                            </div>
+                            <p class="form-error" id="kontak-error" hidden></p>
+
+                        </form>
+
+
+                        <!-- Hasil setelah form dikirim (awalnya tersembunyi) -->
+                        <div class="kontak-hasil" id="kontak-hasil" hidden>
+
+                            <p class="section-label">PESAN TERKIRIM</p>
+
+                            <h3 id="hasil-judul">Terima kasih!</h3>
+
+                            <p class="hasil-teks">
+                                Berikut data yang kamu kirim. Tim GUCIORA akan
+                                segera menghubungi kamu.
+                            </p>
+
+                            <dl class="hasil-daftar" id="hasil-daftar"></dl>
+
+                            <button type="button" class="form-reset" id="kirim-lagi">
+                                Kirim pesan lagi
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+            <!-- ===== HALAMAN: MAPPING (peta situs) ===== -->
+        <div class="page" id="page-mapping">
+            <section class="mapping">
+
+                <div class="mapping-head reveal">
+                    <p class="section-label">PETA SITUS</p>
+                    <h2>Mapping <span>Website GUCIORA</span></h2>
+                    <p class="mapping-text">Susunan halaman website ini dalam bentuk bagan. Klik kotak mana pun untuk langsung menuju halaman atau bagian yang dimaksud.</p>
+                </div>
+
+                <div class="map-tree">
+
+                    <!-- kotak paling atas -->
+                    <a href="#" class="map-box map-root" data-page="beranda">GUCIORA</a>
+                    <span class="map-stem"></span>
+
+                    <!-- cabang ke 5 menu utama -->
+                    <div class="map-branches">
+                    <div class="map-col reveal">
+                        <a href="#" class="map-box map-page" data-page="beranda">Beranda</a><a href="#" class="map-box map-child" data-page="beranda" data-target="bagian-hero">Hero &amp; video</a><a href="#" class="map-box map-child" data-page="beranda" data-target="bagian-intro">Tentang Guci</a><a href="#" class="map-box map-child" data-page="beranda" data-target="bagian-destinasi">Destinasi pilihan</a>
+                    </div>
+                    <div class="map-col reveal">
+                        <a href="#" class="map-box map-page" data-page="destinasi">Destinasi</a><a href="#" class="map-box map-child" data-page="destinasi" data-target="dest-curug-permadi">Curug Permadi</a><a href="#" class="map-box map-child" data-page="destinasi" data-target="dest-bukit-bintang">Bukit Bintang</a><a href="#" class="map-box map-child" data-page="destinasi" data-target="dest-baron-hill">The Baron Hill</a>
+                    </div>
+                    <div class="map-col reveal">
+                        <a href="#" class="map-box map-page" data-page="tentang">Tentang</a><a href="#" class="map-box map-child" data-page="tentang" data-target="tentang-fakta">Fakta Guci</a><a href="#" class="map-box map-child" data-page="tentang" data-target="tentang-faq">Pertanyaan umum</a>
+                    </div>
+                    <div class="map-col reveal">
+                        <a href="#" class="map-box map-page" data-page="kontak">Kontak</a><a href="#" class="map-box map-child" data-page="kontak" data-target="kontak-info">Info kontak</a><a href="#" class="map-box map-child" data-page="kontak" data-target="kontak-form">Formulir pesan</a>
+                    </div>
+                    <div class="map-col reveal">
+                        <span class="map-box map-page map-here">Mapping<small>halaman ini</small></span>
+                    </div>
+                    </div>
+
+                </div>
+
+            </section>
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <div class="logo">
+                    <span class="logo-guci">GUCI</span>
+                    <span class="logo-ora">ORA</span>
+                </div>
+
+                <p>
+                    Guciné Ana, Kangené Mengko.
+                </p>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <p class="footer-contact-title">HUBUNGI KAMI</p>
+
+                <a href="tel:+6281234567890">+62 812-3456-7890</a>
+
+                <a href="mailto:gucioradumy@gmail.com">gucioradumy@gmail.com</a>
+
+                <p class="footer-copy">© 2026 GUCIORA</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= MUSIK LATAR ================= -->
+    <!-- File mp3 ditaruh di assets/audio/musik-latar.mp3 -->
+    <audio id="musik" loop preload="none"><source src="assets/audio/musik-latar.mp3" type="audio/mpeg"></audio>
+    <div class="musik-wrap">
+        <span class="musik-info" id="musik-info" hidden></span>
+        <button type="button" class="tombol-musik" id="tombol-musik" aria-pressed="false">&#9834; Musik: Mati</button>
+    </div>
+
+    <!-- ================= JAVASCRIPT (file terpisah: script.js) ================= -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
